@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<title>Prevención del Acoso Escolar</title>
+
+<style>
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(120deg, #1e3c72, #2a5298);
+    color: #fff;
+}
+nav {
+            background: linear-gradient(90deg, var(--primario), #a29bfe);
+            padding: 1rem 5%;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+       nav {
+    background: linear-gradient(90deg, #6c5ce7, #a29bfe);
+    padding: 1rem 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+}
+
+nav .logo {
+    color: white;
+    font-weight: bold;
+    font-size: 1.4rem;
+    text-transform: uppercase;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+    gap: 20px;
+    margin: 0;
+}
+
+nav ul li a {
+    color: white;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s;
+}
+
+nav ul li a:hover {
+    color: #ff7675;
+}
+.container {
+    max-width: 1100px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+.titulo {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+.titulo h2 {
+    font-size: 32px;
+    color: #feca57;
+}
+
+.cuadros {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 20px;
+}
+
+.cuadro {
+    background: rgba(255,255,255,0.15);
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 0 15px rgba(0,0,0,0.4);
+}
+
+.cuadro h3 {
+    color: #ff9f43;
+    margin-bottom: 10px;
+}
+
+table {
+    width: 100%;
+    margin-top: 40px;
+    border-collapse: collapse;
+    background: rgba(255,255,255,0.15);
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+th, td {
+    padding: 15px;
+    text-align: center;
+    border: 2px solid #feca57;
+}
+
+th {
+    background: linear-gradient(90deg, #ff9f43, #ff6b6b);
+    color: #2d3436;
+}
+
+td {
+    color: #fff;
+}
+
+.listas {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.lista {
+    background: rgba(255,255,255,0.15);
+    padding: 20px;
+    border-radius: 15px;
+}
+
+.lista h3 {
+    color: #1dd1a1;
+    margin-bottom: 10px;
+}
+
+.lista ul {
+    list-style: none;
+}
+
+.lista ul li {
+    padding: 8px 0;
+    border-bottom: 1px dashed #fff;
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Dolores Sucre</div>
+    <ul>
+        <li><a href="inicio.html">Inicio</a></li>
+        <li><a href="que-es.html">¿Qué es el acoso?</a></li>
+        <li><a href="prevenir.html">Prevención</a></li>
+        <li><a href="causas.html">Causas</a></li>
+        <li><a href="para-quien.html">¿A quién afecta?</a></li>
+        <li><a href="juegos.html">Actividades</a></li>
+    </ul>
+   
+</nav>
+
+<div class="container">
+
+    <div class="titulo">
+        <h2>Prevención del Acoso Escolar</h2>
+        <p>Informar, prevenir y actuar para una convivencia sana</p>
+    </div>
+
+    <div class="cuadros">
+        <div class="cuadro">
+            <h3>¿Qué es el acoso escolar?</h3>
+            <p>
+                El acoso escolar es una forma de violencia repetitiva que afecta
+                emocional y psicológicamente a niños y adolescentes dentro de las instituciones educativas.
+            </p>
+        </div>
+
+        <div class="cuadro">
+            <h3>¿Por qué es importante prevenir?</h3>
+            <p>
+                Prevenir el bullying ayuda a proteger la salud mental,
+                el rendimiento académico y la autoestima de los estudiantes.
+            </p>
+        </div>
+
+        <div class="cuadro">
+            <h3>¿Qué hacer ante un caso?</h3>
+            <p>
+                Hablar con un adulto de confianza, denunciar el hecho y
+                apoyar a la víctima son acciones clave para detener el acoso.
+            </p>
+        </div>
+    </div>
+
+    <table>
+        <tr>
+            <th>Grupo</th>
+            <th>Porcentaje</th>
+            <th>Situación</th>
+        </tr>
+        
+        <tr>
+            <td>Estudiantes de primaria</td>
+            <td>32%</td>
+            <td>Han sufrido burlas o insultos</td>
+        </tr>
+        <tr>
+            <td>Estudiantes de secundaria</td>
+            <td>38%</td>
+            <td>Acoso verbal y psicológico</td>
+        </tr>
+        <tr>
+            <td>Adolescentes</td>
+            <td>18%</td>
+            <td>Ciberacoso</td>
+        </tr>
+        <tr>
+            <td>Total estimado Ecuador</td>
+            <td>35%</td>
+            <td>Algún tipo de acoso escolar</td>
+        </tr>
+    </table>
+
+    <!-- LISTAS -->
+    <div class="listas">
+        <div class="lista">
+            <h3>Casos más comunes</h3>
+            <ul>
+                <li>Burlas por apariencia física</li>
+                <li>Apodos ofensivos</li>
+                <li>Exclusión social</li>
+                <li>Insultos constantes</li>
+            </ul>
+        </div>
+
+        <div class="lista">
+            <h3>Casos más graves</h3>
+            <ul>
+                <li>Amenazas físicas</li>
+                <li>Golpes y agresiones</li>
+                <li>Ciberacoso constante</li>
+                <li>Daños emocionales severos</li>
+            </ul>
+        </div>
+    </div>
+
+</div>
+
+</body>
+</html>
